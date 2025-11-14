@@ -1,0 +1,3 @@
+﻿  mpzst 42.cpp
+C:\Users\User\source\repos\mpzst 42\mpzst 42\mpzst 42.cpp(23,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  mpzst 42.vcxproj -> C:\Users\User\source\repos\mpzst 42\x64\Debug\mpzst 42.exe
